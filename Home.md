@@ -7,8 +7,3 @@ _Enderport_ is a Minecraft Mod based on [Fabric Loader](https://github.com/Fabri
 
 此维基包含模组物品介绍及使用, 游戏及模组安装请自行百度  
 This wiki includes introductions & usages of the items in the mod. Please install the game and mod by yourself.
-
------
-
-施工中...  
-Under construction _(Machine translations)_...
