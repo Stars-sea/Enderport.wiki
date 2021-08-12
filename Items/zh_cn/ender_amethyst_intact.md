@@ -1,8 +1,8 @@
 # 末影紫晶 · 全
-[末影紫晶](ender_amethyst.md) 的升级版, 能将周围实体一起传送到地标
+[末影紫晶](https://github.com/Stars-sea/Enderport/wiki/ender_amethyst) 的升级版, 能将周围实体一起传送到地标
 
-> ID: `enderport:ender_amethyst_intact`
-> 分类: 交通运输
+> ID: `enderport:ender_amethyst_intact`  
+> 分类: 交通运输  
 > 最大堆叠: 16
 
 
@@ -11,7 +11,7 @@
 
 
 ## 使用
-> 注意: 看此内容前请看完 [末影紫晶 - 地标](ender_amethyst.md#地标)
+> 注意: 看此内容前请看完 [末影紫晶 - 地标](https://github.com/Stars-sea/Enderport/wiki/ender_amethyst#地标)
 
 ### 与其他实体一起传送
 * 冷却时间: 10s

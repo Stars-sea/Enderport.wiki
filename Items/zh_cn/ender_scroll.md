@@ -2,8 +2,8 @@
 拥有记录特定世界的坐标 和 传送功能
 ~~暂不支持跨服传送~~
 
-> ID: `enderport:ender_scroll`
-> 分类: 交通运输
+> ID: `enderport:ender_scroll`  
+> 分类: 交通运输  
 > 最大堆叠: 16
 
 

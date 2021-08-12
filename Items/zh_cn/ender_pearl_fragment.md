@@ -1,8 +1,8 @@
 # 末影珍珠碎片
 ~~右键有惊喜~~ (会随机传送)
 
-> ID: `enderport:ender_pearl_fragment`
-> 分类: 杂项
+> ID: `enderport:ender_pearl_fragment`  
+> 分类: 杂项  
 > 最大堆叠: 16
 
 

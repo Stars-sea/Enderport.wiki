@@ -11,8 +11,8 @@ Please install the game and mod by yourself.
 
 -----
 
-请先查看 [模组物品介绍](Items.md)  
-Please check [Introductions of the Mod Items](Items.md) first.
+请先查看 [模组物品介绍](https://github.com/Stars-sea/Enderport/wiki/Items)  
+Please check [Introductions of the Mod Items](https://github.com/Stars-sea/Enderport/wiki/Items) first.
 
 如果有任何建议, 欢迎提出, 或者联系下面的邮箱  
 If you have any suggestions, you are welcome to make them or contact the following e-mail:  

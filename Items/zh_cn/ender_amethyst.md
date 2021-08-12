@@ -1,8 +1,8 @@
 # 末影紫晶
 传送到离玩家最近的地标
 
-> ID: `enderport:ender_amethyst`
-> 分类: 交通运输
+> ID: `enderport:ender_amethyst`  
+> 分类: 交通运输  
 > 最大堆叠: 16
 
 
